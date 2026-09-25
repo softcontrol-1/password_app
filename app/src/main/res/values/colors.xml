@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="md_theme_primary">#004B24</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#006633</color>
+    <color name="md_theme_onPrimaryContainer">#8CE1A1</color>
+
+    <!-- Secondary -->
+    <color name="md_theme_secondary">#555F71</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D6E0F6</color>
+    <color name="md_theme_onSecondaryContainer">#596376</color>
+
+    <!-- Tertiary -->
+    <color name="md_theme_tertiary">#3B4248</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#52595F</color>
+    <color name="md_theme_onTertiaryContainer">#C9CFD7</color>
+
+    <!-- Error -->
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#93000A</color>
+
+    <!-- Background & Surface -->
+    <color name="md_theme_background">#F7FAFC</color>
+    <color name="md_theme_onBackground">#181C1E</color>
+    <color name="md_theme_surface">#F7FAFC</color>
+    <color name="md_theme_onSurface">#181C1E</color>
+    <color name="md_theme_surfaceVariant">#E0E3E5</color>
+    <color name="md_theme_onSurfaceVariant">#3F4940</color>
+
+    <!-- Surface Containers -->
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F1F4F6</color>
+    <color name="md_theme_surfaceContainer">#EBEEF0</color>
+    <color name="md_theme_surfaceContainerHigh">#E5E9EB</color>
+    <color name="md_theme_surfaceContainerHighest">#E0E3E5</color>
+
+    <!-- Outline -->
+    <color name="md_theme_outline">#6F7A6F</color>
+    <color name="md_theme_outlineVariant">#BFC9BD</color>
+
+    <!-- Inverse -->
+    <color name="md_theme_inverseSurface">#2D3133</color>
+    <color name="md_theme_inverseOnSurface">#EEF1F3</color>
+    <color name="md_theme_inversePrimary">#84D999</color>
+
+    <!-- Fixed -->
+    <color name="md_theme_primaryFixed">#9FF6B4</color>
+    <color name="md_theme_primaryFixedDim">#84D999</color>
+    <color name="md_theme_tertiaryFixedDim">#C1C7CF</color>
+
+    <!-- Legacy names kept for compat -->
+    <color name="text_secondary">#3F4940</color>
+</resources>

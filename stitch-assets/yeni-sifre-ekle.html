@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yeni Şifre Ekle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary-fixed-dim": "#c1c7cf",
+                        "outline": "#6f7a6f",
+                        "secondary-fixed-dim": "#bdc7dc",
+                        "background": "#f7fafc",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bfc9bd",
+                        "primary": "#004b24",
+                        "on-tertiary-container": "#c9cfd7",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-fixed": "#121c2c",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#555f71",
+                        "surface-container-high": "#e5e9eb",
+                        "tertiary-fixed": "#dde3eb",
+                        "secondary-fixed": "#d9e3f9",
+                        "inverse-primary": "#84d999",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-error": "#ffffff",
+                        "on-surface": "#181c1e",
+                        "primary-fixed": "#9ff6b4",
+                        "tertiary-container": "#52595f",
+                        "secondary-container": "#d6e0f6",
+                        "surface-bright": "#f7fafc",
+                        "primary-container": "#006633",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#84d999",
+                        "on-secondary-container": "#596376",
+                        "on-primary-container": "#8ce1a1",
+                        "inverse-surface": "#2d3133",
+                        "on-background": "#181c1e",
+                        "surface-tint": "#0f6d39",
+                        "on-primary-fixed-variant": "#005228",
+                        "on-surface-variant": "#3f4940",
+                        "on-secondary-fixed-variant": "#3d4759",
+                        "surface-dim": "#d7dadc",
+                        "tertiary": "#3b4248",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "on-tertiary-fixed": "#161c22",
+                        "on-error-container": "#93000a",
+                        "surface": "#f7fafc",
+                        "surface-container": "#ebeef0",
+                        "on-primary-fixed": "#00210c"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "base": "4px",
+                        "gutter": "12px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "edge-margin": "16px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Manrope"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-md": ["JetBrains Mono"],
+                        "headline-sm": ["Manrope"],
+                        "headline-lg": ["Manrope"]
+                    },
+                    fontSize: {
+                        "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "headline-lg-mobile": ["20px", { lineHeight: "28px", fontWeight: "700" }],
+                        "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "500" }],
+                        "headline-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }],
+                        "headline-lg": ["24px", { lineHeight: "32px", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f7fafc; /* surface */
+        }
+        .flat-input {
+            appearance: none;
+            outline: none;
+            box-shadow: none !important;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .flat-input:focus {
+            border-color: #004b24 !important; /* primary */
+            box-shadow: inset 0 0 0 1px #004b24 !important;
+        }
+        /* Hide bottom nav on transaction/sub-pages per logic */
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen flex flex-col relative pb-32">
+<!-- Top App Bar (Transactional variant - Back button) -->
+<header class="bg-surface-container-lowest w-full top-0 sticky z-40 border-b border-outline-variant flat no shadows flex items-center justify-between px-edge-margin h-14">
+<button aria-label="Geri" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low transition-colors active:scale-95 duration-100 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile text-primary flex-1 text-center pr-10">
+            Yeni Şifre Ekle
+        </h1>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-edge-margin pt-xl pb-32 max-w-lg mx-auto w-full">
+<form class="flex flex-col gap-xl">
+<!-- Credentials Section -->
+<section class="flex flex-col gap-gutter bg-surface-container-lowest p-lg rounded-xl border border-tertiary-fixed-dim">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Giriş Bilgileri</h2>
+<!-- App Name -->
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs" for="appName">Uygulama Adı</label>
+<input class="flat-input bg-surface-container-lowest border border-tertiary-fixed-dim rounded-DEFAULT px-md py-sm font-body-md text-body-md text-on-surface w-full h-11" id="appName" placeholder="Örn: Netflix, Google" required="" type="text"/>
+</div>
+<!-- Username/Email -->
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs" for="username">Kullanıcı Adı/Email</label>
+<input class="flat-input bg-surface-container-lowest border border-tertiary-fixed-dim rounded-DEFAULT px-md py-sm font-body-md text-body-md text-on-surface w-full h-11" id="username" placeholder="ornek@email.com" required="" type="text"/>
+</div>
+<!-- Password -->
+<div class="flex flex-col relative">
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs" for="password">Şifre</label>
+<div class="relative w-full">
+<input class="flat-input bg-surface-container-lowest border border-tertiary-fixed-dim rounded-DEFAULT pl-md pr-12 py-sm font-body-md text-body-md text-on-surface w-full h-11" id="password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute right-0 top-0 h-11 w-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="togglePassword()" type="button">
+<span class="material-symbols-outlined" id="visibilityIcon">visibility</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Metadata Section (Emojis) -->
+<section class="flex flex-col gap-gutter bg-surface-container-lowest p-lg rounded-xl border border-tertiary-fixed-dim">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Görsel Tanımlayıcılar</h2>
+<div class="flex gap-md">
+<!-- Emoji 1 Slot -->
+<div class="flex-1 flex flex-col items-center gap-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">Emoji 1</label>
+<button class="w-16 h-16 rounded-xl border-2 border-dashed border-tertiary-fixed-dim bg-surface-container-low flex items-center justify-center hover:border-primary hover:bg-surface-container transition-all" onclick="openEmojiModal('emoji1')" type="button">
+<span class="material-symbols-outlined text-outline" id="emoji1-display">add_reaction</span>
+</button>
+</div>
+<!-- Emoji 2 Slot -->
+<div class="flex-1 flex flex-col items-center gap-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">Emoji 2</label>
+<button class="w-16 h-16 rounded-xl border-2 border-dashed border-tertiary-fixed-dim bg-surface-container-low flex items-center justify-center hover:border-primary hover:bg-surface-container transition-all" onclick="openEmojiModal('emoji2')" type="button">
+<span class="material-symbols-outlined text-outline" id="emoji2-display">add_reaction</span>
+</button>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center mt-sm">Listede kolay bulmak için ikon seçin</p>
+</section>
+<!-- Additional Details (Optional) -->
+<section class="flex flex-col gap-gutter bg-surface-container-lowest p-lg rounded-xl border border-tertiary-fixed-dim">
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs" for="website">Website (Opsiyonel)</label>
+<input class="flat-input bg-surface-container-lowest border border-tertiary-fixed-dim rounded-DEFAULT px-md py-sm font-body-md text-body-md text-on-surface w-full h-11" id="website" placeholder="https://" type="url"/>
+</div>
+</section>
+</form>
+</main>
+<!-- Prominent Save Button (Fixed at Bottom for easy reach) -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-tertiary-fixed-dim p-edge-margin z-30 flex justify-center pb-8 shadow-[0_-4px_24px_rgba(0,0,0,0.05)]">
+<button class="w-full max-w-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm uppercase py-4 rounded-xl hover:bg-primary transition-colors active:translate-y-0.5 shadow-sm flex justify-center items-center gap-sm" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">save</span>
+            KAYDET
+        </button>
+</div>
+<!-- Emoji Selection Bottom Sheet Modal -->
+<div class="fixed inset-0 z-50 hidden" id="emojiModal">
+<!-- Backdrop -->
+<div class="absolute inset-0 bg-on-surface/20 backdrop-blur-sm transition-opacity" onclick="closeEmojiModal()"></div>
+<!-- Sheet -->
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-surface-container-lowest rounded-t-xl shadow-[0_-12px_24px_rgba(0,0,0,0.08)] flex flex-col transition-transform transform translate-y-full" id="emojiSheet">
+<div class="flex justify-center pt-md pb-xs cursor-pointer" onclick="closeEmojiModal()">
+<div class="w-12 h-1 bg-outline-variant rounded-full"></div>
+</div>
+<div class="px-edge-margin pb-md flex justify-between items-center border-b border-surface-container-highest">
+<h3 class="font-headline-md text-headline-md text-on-surface">Emoji Seç</h3>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeEmojiModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Grid -->
+<div class="flex-1 overflow-y-auto p-edge-margin grid grid-cols-4 gap-gutter content-start">
+<!-- Mock Emojis using Material Icons for consistency in this example -->
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('vpn_key')">🗝️</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('lock')">🔒</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('work')">💼</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('mail')">📧</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('public')">🌐</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('shopping_cart')">🛒</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('account_balance')">🏦</button>
+<button class="aspect-square bg-surface-container-low rounded-lg flex justify-center items-center hover:bg-surface-container-high transition-colors text-xl" onclick="selectEmoji('games')">🎮</button>
+</div>
+</div>
+</div>
+<script>
+        // Password Visibility Toggle
+        function togglePassword() {
+            const input = document.getElementById('password');
+            const icon = document.getElementById('visibilityIcon');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.textContent = 'visibility_off';
+            } else {
+                input.type = 'password';
+                icon.textContent = 'visibility';
+            }
+        }
+
+        // Modal Logic
+        let activeEmojiSlot = null;
+
+        function openEmojiModal(slotId) {
+            activeEmojiSlot = slotId;
+            const modal = document.getElementById('emojiModal');
+            const sheet = document.getElementById('emojiSheet');
+            modal.classList.remove('hidden');
+            // Small delay to allow display:block to apply before animating transform
+            setTimeout(() => {
+                sheet.classList.remove('translate-y-full');
+            }, 10);
+        }
+
+        function closeEmojiModal() {
+            const modal = document.getElementById('emojiModal');
+            const sheet = document.getElementById('emojiSheet');
+            sheet.classList.add('translate-y-full');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                activeEmojiSlot = null;
+            }, 300); // match transition duration
+        }
+
+        function selectEmoji(iconName) {
+            if (activeEmojiSlot) {
+                const displayArea = document.getElementById(activeEmojiSlot + '-display');
+                displayArea.textContent = iconName;
+                displayArea.classList.remove('text-outline');
+                displayArea.classList.add('text-primary');
+                // visual feedback
+                displayArea.parentElement.classList.add('border-primary', 'bg-surface-container');
+            }
+            closeEmojiModal();
+        }
+    </script>
+</body></html>

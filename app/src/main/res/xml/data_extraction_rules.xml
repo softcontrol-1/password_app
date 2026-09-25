@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <domain-config>
+        <domain includeSubdomains="true">example.com</domain>
+        <exclude-domain includeSubdomains="true">example.com</exclude-domain>
+        <path-rule pattern="/.*">
+            <certificate-pin digests="sha256/base64hash" />
+        </path-rule>
+    </domain-config>
+</data-extraction-rules>

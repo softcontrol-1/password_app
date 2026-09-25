@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_kasa"
+        android:icon="@drawable/ic_key"
+        android:title="@string/tab_kasa" />
+    <item
+        android:id="@+id/nav_guvenlik"
+        android:icon="@drawable/ic_shield"
+        android:title="@string/tab_guvenlik" />
+    <item
+        android:id="@+id/nav_uretici"
+        android:icon="@drawable/ic_autorenew"
+        android:title="@string/tab_uretici" />
+    <item
+        android:id="@+id/nav_ayarlar"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/tab_ayarlar" />
+</menu>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Şifre Yöneticisi</string>
+    <string name="copy">Kopyala</string>
+    <string name="delete">Sil</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="back">Geri</string>
+    <string name="search_hint">Ara...</string>
+    <string name="add_password">Yeni Şifre Ekle</string>
+
+    <!-- Main Screen -->
+    <string name="tab_kasa">Kasa</string>
+    <string name="tab_guvenlik">Güvenlik</string>
+    <string name="tab_uretici">Üretici</string>
+    <string name="tab_ayarlar">Ayarlar</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_work">İş</string>
+    <string name="filter_personal">Kişisel</string>
+    <string name="filter_bank">Banka</string>
+    <string name="empty_state">Henüz şifre eklenmedi.\nYeni eklemek için + butonuna dokunun.</string>
+
+    <!-- Add Password Screen -->
+    <string name="section_credentials">Giriş Bilgileri</string>
+    <string name="label_app_name">Uygulama Adı</string>
+    <string name="hint_app_name">Örn: Netflix, Google</string>
+    <string name="label_username">Kullanıcı Adı/Email</string>
+    <string name="hint_username">ornek@email.com</string>
+    <string name="label_password">Şifre</string>
+    <string name="hint_password">••••••••</string>
+    <string name="section_visual">Görsel Tanımlayıcılar</string>
+    <string name="emoji_1">Emoji 1</string>
+    <string name="emoji_2">Emoji 2</string>
+    <string name="emoji_hint">Listede kolay bulmak için ikon seçin</string>
+    <string name="label_website">Website (Opsiyonel)</string>
+    <string name="hint_website">https://</string>
+    <string name="error_title_required">Başlık ve şifre zorunludur!</string>
+    <string name="error_emoji_required">Lütfen 2 emoji seçin!</string>
+
+    <!-- Emoji Modal -->
+    <string name="emoji_select_title">Emoji Seç</string>
+    <string name="category_security">Güvenlik &amp; Erişim</string>
+    <string name="category_finance">Finans &amp; İş</string>
+    <string name="category_tech">Teknoloji &amp; Sosyal</string>
+
+    <!-- Delete Dialog -->
+    <string name="delete_title">Şifre Sil</string>
+    <string name="delete_message">\'%s\' şifresi silinecek. Emin misin?</string>
+    <string name="password_copied">Şifre panoya kopyalandı</string>
+</resources>

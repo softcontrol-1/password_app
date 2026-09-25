@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Şifre Yöneticisi - Kasa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary-fixed-dim": "#c1c7cf",
+                        "outline": "#6f7a6f",
+                        "secondary-fixed-dim": "#bdc7dc",
+                        "background": "#f7fafc",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bfc9bd",
+                        "primary": "#004b24",
+                        "on-tertiary-container": "#c9cfd7",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-fixed": "#121c2c",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#555f71",
+                        "surface-container-high": "#e5e9eb",
+                        "tertiary-fixed": "#dde3eb",
+                        "secondary-fixed": "#d9e3f9",
+                        "inverse-primary": "#84d999",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-error": "#ffffff",
+                        "on-surface": "#181c1e",
+                        "primary-fixed": "#9ff6b4",
+                        "tertiary-container": "#52595f",
+                        "secondary-container": "#d6e0f6",
+                        "surface-bright": "#f7fafc",
+                        "primary-container": "#006633",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#84d999",
+                        "on-secondary-container": "#596376",
+                        "on-primary-container": "#8ce1a1",
+                        "inverse-surface": "#2d3133",
+                        "on-background": "#181c1e",
+                        "surface-tint": "#0f6d39",
+                        "on-primary-fixed-variant": "#005228",
+                        "on-surface-variant": "#3f4940",
+                        "on-secondary-fixed-variant": "#3d4759",
+                        "surface-dim": "#d7dadc",
+                        "tertiary": "#3b4248",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "on-tertiary-fixed": "#161c22",
+                        "on-error-container": "#93000a",
+                        "surface": "#f7fafc",
+                        "surface-container": "#ebeef0",
+                        "on-primary-fixed": "#00210c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "gutter": "12px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "edge-margin": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-md": ["JetBrains Mono"],
+                        "headline-sm": ["Manrope"],
+                        "headline-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Hide scrollbar for cleaner UI but keep functionality */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased h-screen flex flex-col font-body-md text-body-md overflow-hidden pb-20 md:pb-0 md:flex-row">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface-container-lowest border-b border-outline-variant flex items-center justify-between px-edge-margin h-14 w-full z-40 hidden md:flex">
+<div class="flex items-center gap-sm text-primary font-headline-md text-headline-md">
+<span class="material-symbols-outlined text-primary active:scale-95 transition-transform duration-100 hover:bg-surface-container-low p-2 rounded-full cursor-pointer" data-icon="lock" data-weight="fill">lock</span>
+<h1>Şifre Yönetici</h1>
+</div>
+<nav class="flex items-center gap-md font-label-md text-label-md">
+<a class="text-primary hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full bg-primary-container text-on-primary-container flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="key" data-weight="fill">key</span>
+                Kasa
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+                Güvenlik
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+                Üretici
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Ayarlar
+            </a>
+</nav>
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors p-2 rounded-full active:scale-95 transition-transform duration-100 flex items-center">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</button>
+</header>
+<!-- Mobile TopAppBar -->
+<header class="w-full top-0 sticky bg-surface-container-lowest border-b border-outline-variant flex items-center justify-between px-edge-margin h-14 w-full z-40 md:hidden">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="lock" data-weight="fill">lock</span>
+<h1 class="font-headline-md text-headline-md-mobile text-primary">Şifre Yöneticisi</h1>
+</div>
+<button class="text-on-surface-variant p-2 rounded-full active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto px-edge-margin py-lg md:px-xl md:py-xl flex flex-col gap-xl max-w-5xl mx-auto w-full">
+<!-- Search and Filter (Bento Header) -->
+<section class="flex flex-col md:flex-row gap-gutter">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full pl-[40px] pr-sm py-sm rounded-lg border border-tertiary-fixed-dim bg-surface-container-lowest text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all font-label-md text-label-md" placeholder="Ara..." type="text"/>
+</div>
+<div class="flex gap-sm overflow-x-auto hide-scrollbar pb-1 md:pb-0 shrink-0">
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap active:scale-95 transition-transform">Tümü</button>
+<button class="bg-surface-container-low text-on-surface-variant border border-tertiary-fixed-dim px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap hover:bg-surface-container active:scale-95 transition-all">İş</button>
+<button class="bg-surface-container-low text-on-surface-variant border border-tertiary-fixed-dim px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap hover:bg-surface-container active:scale-95 transition-all">Kişisel</button>
+<button class="bg-surface-container-low text-on-surface-variant border border-tertiary-fixed-dim px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap hover:bg-surface-container active:scale-95 transition-all">Banka</button>
+</div>
+</section>
+<!-- Password Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-tertiary-fixed-dim rounded-lg p-md hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow duration-200 cursor-pointer group flex flex-col gap-sm relative">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface" data-icon="mail">mail</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Google</h3>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">user@gmail.com</p>
+</div>
+<button class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity p-1 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-tertiary-fixed-dim rounded-lg p-md hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow duration-200 cursor-pointer group flex flex-col gap-sm relative">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error" data-icon="movie">movie</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Netflix</h3>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">family@domain.com</p>
+</div>
+<button class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity p-1 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-tertiary-fixed-dim rounded-lg p-md hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow duration-200 cursor-pointer group flex flex-col gap-sm relative">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Garanti BBVA</h3>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">123456789</p>
+</div>
+<button class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity p-1 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest border border-tertiary-fixed-dim rounded-lg p-md hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow duration-200 cursor-pointer group flex flex-col gap-sm relative">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface" data-icon="shopping_cart">shopping_cart</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Amazon</h3>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">user@gmail.com</p>
+</div>
+<button class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity p-1 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Mobile Floating Action Button -->
+<button class="fixed bottom-[88px] right-md w-14 h-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-[0_4px_12px_rgba(0,0,0,0.15)] active:translate-y-1 transition-all md:hidden z-50">
+<span class="material-symbols-outlined text-[28px]" data-icon="add">add</span>
+</button>
+<!-- Desktop Prominent Button -->
+<div class="hidden md:block fixed bottom-xl right-xl z-50">
+<button class="bg-primary-container text-on-primary-container px-lg py-sm rounded-full font-headline-sm text-headline-sm uppercase tracking-wider flex items-center gap-2 shadow-[0_4px_12px_rgba(0,0,0,0.15)] hover:bg-primary-fixed-variant active:translate-y-1 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+            ŞİFRE EKLE
+        </button>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest border-t border-outline-variant md:hidden">
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="key" data-weight="fill">key</span>
+<span class="font-label-md text-label-md mt-1">Kasa</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+<span class="font-label-md text-label-md mt-1">Güvenlik</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+<span class="font-label-md text-label-md mt-1">Üretici</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md mt-1">Ayarlar</span>
+</button>
+</nav>
+</body></html>

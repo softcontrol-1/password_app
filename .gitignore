@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.class
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+local.properties
+.classpath
+.project
+.cproject
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Android
+.android/
+*.apk
+*.ap_
+*.aab
+
+# Local database
+*.db
+*.db-journal
+
+# Backup files
+*.bak
+*~
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
