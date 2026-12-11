@@ -4,7 +4,7 @@
 
 1. Android Studio'yu aç
 2. `File > Open` 
-3. `c:\Users\Bunyamin\Desktop\şifre` klasörünü seç
+3. `C:\Users\Bunyamin\Desktop\Projeler\orja\password_app-geli-tirme` klasörünü seç
 4. "Trust Project" tıkla
 
 ## 2️⃣ Gradle Sync Yap
@@ -32,9 +32,11 @@ Menu: Run > Run 'app'
 
 ## 5️⃣ İlk Adımlar
 
-### ✅ Giriş
-- Master Şifre gir: `sifremin123`
-- "Giriş Yap" tıkla
+### ✅ Kilit açma
+- Uygulama açılışta kilitlidir; parmak izi/yüz tanıma veya telefonun PIN, desen ya da şifresiyle açılır
+- Ayrı bir master şifre yoktur
+- Uygulama 30 saniyeden uzun arka planda kalırsa yeniden kilitlenir
+- Telefonda ekran kilidi yoksa uygulama kilitlenemez, bu durumda uyarı gösterilir
 
 ### ✅ Şifre Ekle
 - "➕ Şifre Ekle" tıkla
@@ -48,11 +50,7 @@ Menu: Run > Run 'app'
 ### ✅ Şifre Kopyala
 - Listede "Discord" (💬🎮) satırını bul
 - 📋 ikonuna tıkla
-- Şifre panoya kopyalandı ✓
-
-### ✅ Çıkış
-- "Çıkış" tıkla
-- Şifre temizlenecek, login gerekli
+- Şifre panoya kopyalandı ✓ (30 saniye sonra pano otomatik temizlenir)
 
 ## 🎯 Emoji Seçme Tıpları
 
@@ -80,15 +78,12 @@ File > Invalidate Caches > Invalidate and Restart
 ```
 
 ### Veritabanı hatası
-```
-// Uygulamayı silip, yeniden kur
-// Şifrelerin hepsi silinecek (Master şifre unutulmuş ise)
-```
+Uygulamayı veya uygulama verilerini silmek kayıtlı şifreleri kaybettirebilir. Önce Ayarlar > Şifreleri dışa aktar ile yedek alın; yedek metin dosyası şifreleri okunabilir biçimde içerir ve güvenli saklanmalıdır.
 
 ## 📚 Öğrendiklerimiz
 
-✅ Master şifre sistemi
-✅ AES-256 encryption
+✅ Biyometrik / cihaz kilidiyle uygulama kilidi
+✅ AES-256-GCM şifreleme (Android KeyStore)
 ✅ SQLite database (Room)
 ✅ Material Design 3
 ✅ MVVM architecture
@@ -97,10 +92,7 @@ File > Invalidate Caches > Invalidate and Restart
 ## 🚀 Sonraki Adımlar
 
 1. **Şifre Generator** ekle
-2. **Arama** fonksiyonu
-3. **Dark Mode** support
-4. **Biyometrik** giriş
-5. **Şifre import/export**
+2. **Şifre içe aktarma** özelliği ekle
 
 ---
 
