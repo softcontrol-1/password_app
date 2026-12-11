@@ -2,6 +2,7 @@
 .gradle/
 build/
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 *.class
 
 # Android Studio
@@ -44,3 +45,6 @@ local.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Yerel yedekler
+_yedek_*/
